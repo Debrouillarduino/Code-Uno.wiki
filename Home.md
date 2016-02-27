@@ -1,36 +1,38 @@
 # Welcome to the Code-Uno wiki!
+
     #include <Servo.h>
-Servo myservo1;  // create servo object to control a servo
-Servo myservo2;  // create servo object to control a servo
 
-void setup() {
-  myservo1.attach(10);  // attaches the servo on pin 9 to the servo object
-  myservo2.attach(11);  // attaches the servo on pin 9 to the servo object
-}
+    Servo myservo1; 
+    Servo myservo2;  
 
-void avant() {
-  myservo1.write(0);  
-  //myservo2.write(180);
-  }
+    void setup() {
+      myservo1.attach(10);   
+      myservo2.attach(11); 
+    }
 
-void arriere() {
-  myservo1.write(180);  
-  //myservo2.write(0);
-  }
+    void avant() {
+      myservo1.write(0);  
+      //myservo2.write(180);
+    }
 
-void droite() {
-  myservo1.write(180);  
-  //myservo2.write(180);
-  }
+    void arriere() {
+      myservo1.write(180);  
+      //myservo2.write(0);
+    }
 
-void gauche() {
-  myservo1.write(0);  
-  //myservo2.write(0);
-  }
+    void droite() {
+      myservo1.write(180);  
+      //myservo2.write(180);
+    }
 
-void loop() {
-  avant();
-  delay(1000);
-  arriere();
-  delay(1000);
-}
+    void gauche() {
+      myservo1.write(0);  
+      //myservo2.write(0);
+    }
+
+    void loop() {
+      avant();
+      delay(1000);
+      arriere();
+      delay(1000);
+    }
